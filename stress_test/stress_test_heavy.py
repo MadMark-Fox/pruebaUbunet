@@ -4,7 +4,7 @@ import time
 import random
 import string
 
-TARGET_URL = "https://ubunet.es/"
+TARGET_URL = "https://marca.es"
 NUM_THREADS = 500
 
 # Contador global thread-safe
