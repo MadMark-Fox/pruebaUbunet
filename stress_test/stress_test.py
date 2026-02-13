@@ -2,7 +2,7 @@ import threading
 import requests
 import time
 
-TARGET_URL = "https://ubunet.es/" 
+TARGET_URL = "https://marca.es/" 
 NUM_THREADS = 500
 
 # Contador global thread-safe
